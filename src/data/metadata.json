@@ -1,0 +1,34 @@
+{
+  "title": "Pasupathuru Gram Panchayat Electoral Roll 2026",
+  "language": "English",
+  "sourceLanguage": "Telugu",
+  "recordCount": 1895,
+  "district": "Chittoor",
+  "division": "Palamaneru",
+  "assemblyConstituency": "174 - Palamaneru",
+  "mandal": "Gangavaram",
+  "gramPanchayat": "Pasupathuru",
+  "publicationDate": "2026-04-15",
+  "ageAsOfDate": "2026-01-01",
+  "genderCounts": {
+    "Male": 925,
+    "Female": 970
+  },
+  "wardCounts": {
+    "1": 189,
+    "2": 189,
+    "3": 189,
+    "4": 189,
+    "5": 189,
+    "6": 189,
+    "7": 189,
+    "8": 189,
+    "9": 189,
+    "10": 194
+  },
+  "notes": [
+    "Personal names are transliterated from Telugu into Latin script, not translated. Original Telugu names are retained in sourceNameTelugu for verification.",
+    "Voter ID values and house numbers are preserved as printed.",
+    "Some source spellings may contain OCR or source-document errors; verify against the original PDF before official use."
+  ]
+}
